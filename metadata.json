@@ -1,0 +1,5 @@
+{
+  "name": "AxelTV",
+  "description": "A modern web application for streaming free-to-air TV channels, inspired by Molotov. It features a sleek dark interface, channel categories, a dynamic search, and a local favorites system.",
+  "requestFramePermissions": []
+}
